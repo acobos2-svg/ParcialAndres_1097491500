@@ -1,19 +1,79 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center"
+    android:background="#FFFFFF">
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Hola mundillo!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        android:layout_marginBottom="20dp"
+        android:text="@string/author_name"
+        android:textSize="24sp" />
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <EditText
+        android:id="@+id/num1"
+        style="@style/CalculatorEditText"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:hint="@string/numero_1"
+        android:inputType="numberDecimal"
+        android:gravity="center"
+        android:textSize="18sp"
+        android:autofillHints="number" />
+
+    <EditText
+        android:id="@+id/num2"
+        style="@style/CalculatorEditText"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:hint="@string/numero_2"
+        android:inputType="numberDecimal"
+        android:gravity="center"
+        android:textSize="18sp"
+        android:layout_marginTop="10dp"
+        android:autofillHints="number" />
+
+    <TextView
+        android:id="@+id/resultado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/resultado"
+        android:textSize="20sp"
+        android:gravity="center"
+        android:layout_marginTop="20dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="20dp">
+
+        <Button
+            android:id="@+id/btnSuma"
+            style="@style/BorderlessButton"
+            android:text="@string/suma" />
+
+        <Button
+            android:id="@+id/btnResta"
+            style="@style/BorderlessButton"
+            android:text="@string/resta" />
+
+        <Button
+            android:id="@+id/btnMulti"
+            style="@style/BorderlessButton"
+            android:text="@string/multiplicacion" />
+
+        <Button
+            android:id="@+id/btnDiv"
+            style="@style/BorderlessButton"
+            android:text="@string/division" />
+    </LinearLayout>
+
+</LinearLayout>
